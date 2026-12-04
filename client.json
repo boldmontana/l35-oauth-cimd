@@ -1,0 +1,16 @@
+{
+ "client_name": "L35 Test Client",
+ "redirect_uris": [
+  "http://127.0.0.1:8788/cb"
+ ],
+ "grant_types": [
+  "authorization_code",
+  "refresh_token"
+ ],
+ "response_types": [
+  "code"
+ ],
+ "token_endpoint_auth_method": "private_key_jwt",
+ "client_id": "https://cdn.jsdelivr.net/gh/boldmontana/l35-cimd@main/client.json",
+ "jwks_uri": "https://cdn.jsdelivr.net/gh/boldmontana/l35-cimd@main/jwks.json"
+}
